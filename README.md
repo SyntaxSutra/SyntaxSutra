@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=210&section=header&text=Akshaya%20Aman&fontSize=50&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=CSE%20%40%20NMIT%20'28%20%7C%20C%2B%2B%20%26%20DSA%20%7C%20Full-Stack%20%26%20AI&descAlignY=60&descSize=16" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=200&section=header&text=Akshaya%20Aman&fontSize=50&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=CSE%20at%20NMIT%20%7C%20C%2B%2B%20-%20Full-Stack%20-%20AI&descAlignY=62&descSize=16" alt="Akshaya Aman" />
 </div>
 
 <!-- Animated Typing Sub-header -->
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/akshayaaman/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:akshayaaman01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/SyntaxSutra"><img src="https://img.shields.io/badge/Portfolio_%2F_GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="https://github.com/SyntaxSutra"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
 </p>
 
 ---
@@ -85,15 +85,18 @@ class AkshayaAman {
 
 ---
 
-### 📊 Live Activity & Analytics
+### 📊 Live Activity & Streak
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SyntaxSutra&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SyntaxSutra/SyntaxSutra/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SyntaxSutra/SyntaxSutra/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/SyntaxSutra/SyntaxSutra/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=SyntaxSutra&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyntaxSutra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=SyntaxSutra&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <!-- Animated Wave Footer -->
